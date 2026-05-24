@@ -9,7 +9,7 @@ import sys, io, time
 sys.stdout.reconfigure(encoding='utf-8')
 
 # 导入核心模块
-from etf_penetration_web import analyze_etf_penetration
+from core import analyze_etf_penetration
 
 # ── 页面配置 ─────────────────────────────────────────────────────────────
 st.set_page_config(
